@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-08T13:20:25.553348+00:00",
+  "fetched_at": "2026-12-09T00:47:47.380775+00:00",
   "profile": {
     "login": "vanhhoang",
     "name": "Vanh",
@@ -100,11 +100,6 @@
     "visibility": "owner-authenticated",
     "restricted_count": 0,
     "days": [
-      {
-        "date": "2025-12-09",
-        "level": 0,
-        "count": 0
-      },
       {
         "date": "2025-12-10",
         "level": 0,
@@ -1922,6 +1917,11 @@
       },
       {
         "date": "2026-12-08",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-12-09",
         "level": 0,
         "count": 0
       }
